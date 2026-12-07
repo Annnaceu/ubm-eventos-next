@@ -6,7 +6,8 @@ import "./globals.css"; // o CSS global, importado UMA vez, aqui
 
 // metadata: o Next escreve o <title> e a <meta description> no <head>
 export const metadata = {
-   title: "UBM Eventos",
+   // ALTERADO (Etapa 3): default = título da Home; template = molde das outras páginas
+   title: { default: "UBM Eventos", template: "%s | UBM Eventos" },
    description: "Portal de eventos acadêmicos do Centro Universitário de Barra Mansa",
 };
 

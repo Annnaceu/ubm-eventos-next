@@ -1,4 +1,7 @@
 // src/app/sobre/page.js — a pasta "sobre" vira a rota /sobre
+
+// NOVO (Etapa 3): pelo template do layout, a aba mostra "Sobre | UBM Eventos"
+export const metadata = { title: "Sobre" };
 export default function Sobre() {
   return (
      <section className="sobre">
