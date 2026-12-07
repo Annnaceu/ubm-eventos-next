@@ -1,0 +1,212 @@
+/* src/app/globals.css — o CSS de TODO o portal Next (era o index.css + App.css)
+   Importado uma única vez, no layout.js. Um bloco por etapa da Aula 13. */
+
+/* ================= Etapa 1: base, cabeçalho, menu e página ================= */
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: system-ui, "Segoe UI", Roboto, Arial, sans-serif;
+  color: #1e293b;
+  background: #f5f7fb;
+}
+
+.app-header {
+  background: #1e2761;
+  color: #ffffff;
+  padding: 24px 32px;
+}
+
+.app-header h1 {
+  margin: 0;
+}
+
+.app-header p {
+  color: #cadcfc;
+  margin: 4px 0 0;
+}
+
+.app-nav {
+  display: flex;
+  gap: 8px;
+  padding: 12px 32px;
+  background: #ffffff;
+  border-bottom: 1px solid #e2e8f0;
+}
+
+.app-nav a {
+  color: #1e2761;
+  font-weight: 600;
+  text-decoration: none;
+  padding: 6px 14px;
+  border-radius: 8px;
+}
+
+.app-nav a:hover {
+  background: #f1f5f9;
+}
+
+.pagina {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 32px;
+}
+
+.titulo-pagina {
+  color: #1e2761;
+  margin: 0 0 20px;
+}
+
+.aviso {
+  background: #ffffff;
+  border-left: 4px solid #1e2761;
+  border-radius: 8px;
+  padding: 16px 20px;
+  color: #475569;
+}
+
+.aviso h2 {
+  color: #1e2761;
+  margin: 0 0 8px;
+}
+
+.botao-voltar {
+  display: inline-block;
+  margin-top: 12px;
+  color: #1e2761;
+  font-weight: 600;
+}
+
+.sobre {
+  background: #ffffff;
+  border-radius: 12px;
+  padding: 24px 28px;
+  line-height: 1.6;
+}
+/* ================= Etapa 2: a lista e o cartão de evento ================= */
+
+.lista-eventos {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 20px;
+}
+
+.evento-card {
+  background: #ffffff;
+  border-radius: 12px;
+  padding: 20px;
+  box-shadow: 0 2px 8px rgba(30, 39, 97, 0.12);
+  border-top: 4px solid #1e2761;
+}
+
+.evento-card h3 {
+  margin: 10px 0 8px;
+  color: #1e2761;
+}
+
+.evento-tipo {
+  display: inline-block;
+  background: #cadcfc;
+  color: #1e2761;
+  font-size: 0.75rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  padding: 4px 10px;
+  border-radius: 999px;
+}
+
+.evento-info {
+  color: #475569;
+  margin: 0 0 8px;
+}
+
+.evento-vagas {
+  color: #1e2761;
+  font-weight: 600;
+  margin: 0;
+}
+
+.evento-link {
+  display: inline-block;
+  margin-top: 12px;
+  color: #1e2761;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.evento-link:hover {
+  text-decoration: underline;
+}
+/* ================= Etapa 3: a página de detalhe ================= */
+
+.detalhe {
+  background: #ffffff;
+  border-radius: 12px;
+  padding: 28px;
+  box-shadow: 0 2px 8px rgba(30, 39, 97, 0.12);
+  border-top: 4px solid #1e2761;
+}
+
+.detalhe h2 {
+  color: #1e2761;
+  margin: 12px 0 8px;
+}
+
+.detalhe-descricao {
+  line-height: 1.6;
+  margin: 16px 0;
+}
+
+.detalhe-vagas {
+  display: inline-block;
+  background: #e8f5ec;
+  color: #1e8449;
+  font-weight: 600;
+  padding: 6px 12px;
+  border-radius: 8px;
+}
+
+.detalhe-vagas.esgotado {
+  background: #fdecea;
+  color: #b42318;
+}
+/* ================= Etapa 4: a busca e o menu ativo ================= */
+
+.busca {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 20px;
+}
+
+.busca input {
+  flex: 1;
+  max-width: 420px;
+  padding: 10px 14px;
+  font-size: 1rem;
+  border: 1px solid #cbd5e1;
+  border-radius: 8px;
+}
+
+.busca input:focus {
+  outline: 2px solid #1e2761;
+  border-color: #1e2761;
+}
+
+.busca-contador {
+  color: #475569;
+}
+
+.busca-limpar {
+  border: none;
+  background: none;
+  color: #1e2761;
+  font-weight: 600;
+  text-decoration: underline;
+  cursor: pointer;
+  padding: 0;
+  font-size: 1rem;
+}
